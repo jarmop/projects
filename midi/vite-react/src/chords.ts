@@ -11,26 +11,28 @@ const NOTE_NAMES = [
 ];
 
 const CHORDS = [
-    { name: "",       intervals: [0, 4, 7] },
-    { name: "m",      intervals: [0, 3, 7] },
-    { name: "dim",    intervals: [0, 3, 6] },
-    { name: "aug",    intervals: [0, 4, 8] },
-    { name: "sus2",   intervals: [0, 2, 7] },
-    { name: "sus4",   intervals: [0, 5, 7] },
+    { name: "",         intervals: [0, 4, 7] },
+    { name: "m",        intervals: [0, 3, 7] },
+    { name: "dim",      intervals: [0, 3, 6] },
+    { name: "aug",      intervals: [0, 4, 8] },
+    { name: "sus2",     intervals: [0, 2, 7] },
+    { name: "sus4",     intervals: [0, 5, 7] },
 
-    { name: "maj7",   intervals: [0, 4, 7, 11] },
-    { name: "7",      intervals: [0, 4, 7, 10] },
-    { name: "m7",     intervals: [0, 3, 7, 10] },
-    { name: "mMaj7",  intervals: [0, 3, 7, 11] },
-    { name: "dim7",   intervals: [0, 3, 6, 9] },
-    { name: "m7b5",   intervals: [0, 3, 6, 10] },
-    { name: "6",      intervals: [0, 4, 7, 9] },
-    { name: "m6",     intervals: [0, 3, 7, 9] },
+    { name: "maj7",     intervals: [0, 4, 7, 11] },
+    { name: "maj7#5",   intervals: [0, 4, 8, 11] },
+    { name: "7",        intervals: [0, 4, 7, 10] },
+    { name: "m7",       intervals: [0, 3, 7, 10] },
+    { name: "mMaj7",    intervals: [0, 3, 7, 11] },
+    { name: "dim7",     intervals: [0, 3, 6, 9] },
+    { name: "dimMaj7",  intervals: [0, 3, 6, 11] },
+    { name: "m7b5",     intervals: [0, 3, 6, 10] },
+    { name: "6",        intervals: [0, 4, 7, 9] },
+    { name: "m6",       intervals: [0, 3, 7, 9] },
 
-    { name: "add9",   intervals: [0, 2, 4, 7] },
-    { name: "9",      intervals: [0, 2, 4, 7, 10] },
-    { name: "maj9",   intervals: [0, 2, 4, 7, 11] },
-    { name: "m9",     intervals: [0, 2, 3, 7, 10] }
+    { name: "add9",     intervals: [0, 2, 4, 7] },
+    { name: "9",        intervals: [0, 2, 4, 7, 10] },
+    { name: "maj9",     intervals: [0, 2, 4, 7, 11] },
+    { name: "m9",       intervals: [0, 2, 3, 7, 10] }
 ];
 
 type Chord = {

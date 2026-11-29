@@ -58,7 +58,7 @@ function App() {
       {!navigator.requestMIDIAccess && <p>
         Web MIDI API not supported
       </p>}
-      <p>{chordName}</p>
+      <p style={{fontSize: "120px", textAlign: "center"}}>{chordName}</p>
     </>
   )
 }
