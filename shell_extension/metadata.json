@@ -1,0 +1,9 @@
+{
+    "uuid": "hello-world@example.com",
+    "name": "Hello World",
+    "description": "My first top bar application",
+    "shell-version": [
+        "46"
+    ],
+    "version": 1
+}
